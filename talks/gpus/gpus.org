@@ -1,0 +1,51 @@
+
+
+
+
+* CPU stats
+
+** 6502
+
+From Claude (and Wikipedia):
+- 1975
+- 3,500 transistors; about 650 in instruction decode (although decode
+  plus control logic takes about half the chip).
+- Memory access: 1 cycle
+- 2 MHz in the BBC Micro
+  
+Registers: A, X, Y, PC (16bit program counter), P (status) nvbdizc, S
+(stack); all 8 bits.
+
+Size: 3.9 x 4.3 mm [[https://www.researchgate.net/figure/Comparing-die-sizes-and-transistor-counts-Relative-die-sizes-of-different-processors-had_fig1_336906694]]
+
+** ARM cortex M4F
+
+Used in the micro:bit version 2.
+
+- 64 MHz, 32 bit
+- Maybe a few x 100,000 transistors
+- 16 registers (including SP and link register) plus two status registers
+- 3 stage pipeline (fetch, decode, execute)
+  
+** Zen 5 core
+
+- 1MB per core L2 cache
+- 80 kB per core L1 cache
+- 32MB L3 cache
+- Maybe 0.5 billion transistors per core? (includes L2 cache).
+
+- One CCD ("chiplet") is 8 Zen 5 cores, and ~8.3bn transistors.
+  Also 70mm^2. Maybe 4.6mm^2 per core, including L2. 
+
+  Images:
+ [[https://www.techpowerup.com/327388/amd-granite-ridge-zen-5-processor-annotated]]
+
+* References
+
+- 50 years of microprocessor trend data:
+  [[https://github.com/karlrupp/microprocessor-trend-data]]
+
+- Image of the 6502 die: By Pauli Rautakorpi - Own work, CC BY 3.0,
+  https://commons.wikimedia.org/wiki/Special:Redirect/page/53469085
+
+- https://en.wikipedia.org/wiki/MOS_Technology_6502#Programmer's_model
