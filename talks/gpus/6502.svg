@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="148mm"
+   viewBox="0 0 210 148"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="6502.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.92572818"
+     inkscape:cx="621.13265"
+     inkscape:cy="227.38856"
+     inkscape:window-width="1969"
+     inkscape:window-height="1068"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="0"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <linearGradient
+       id="swatch2"
+       inkscape:swatch="solid">
+      <stop
+         style="stop-color:#000000;stop-opacity:1;"
+         offset="0"
+         id="stop2" />
+    </linearGradient>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g20"
+       transform="translate(-7.7799466,62.530796)">
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4"
+         xlink:href="#rect4"
+         id="use13" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4"
+         xlink:href="#rect4"
+         transform="translate(2)"
+         id="use14" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4"
+         xlink:href="#rect4"
+         transform="translate(5.9999995)"
+         id="use16" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4"
+         xlink:href="#rect4"
+         transform="translate(9.9999995)"
+         id="use18" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4"
+         xlink:href="#rect4"
+         transform="translate(14)"
+         id="use20" />
+      <rect
+         style="fill:none;stroke:#767676;stroke-width:0.0628674;stroke-opacity:1"
+         id="rect4"
+         width="2"
+         height="4"
+         x="138.39273"
+         y="49.469204"
+         rx="0"
+         ry="0"
+         inkscape:tile-cx="146.89235"
+         inkscape:tile-cy="60.002581"
+         inkscape:tile-w="2"
+         inkscape:tile-h="3.9999999"
+         inkscape:tile-x0="145.89235"
+         inkscape:tile-y0="58.002581" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4"
+         xlink:href="#rect4"
+         transform="translate(3.9999995)"
+         id="use15" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4"
+         xlink:href="#rect4"
+         transform="translate(7.9999995)"
+         id="use17" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4"
+         xlink:href="#rect4"
+         transform="translate(12)"
+         id="use19" />
+    </g>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.174515;stroke-opacity:1"
+       id="rect3"
+       width="16"
+       height="4"
+       x="130.61276"
+       y="112"
+       rx="0"
+       ry="0" />
+    <g
+       id="g2"
+       inkscape:tile-cx="143.46316"
+       inkscape:tile-cy="67.999998"
+       inkscape:tile-w="16.000004"
+       inkscape:tile-h="4"
+       inkscape:tile-x0="135.46316"
+       inkscape:tile-y0="65.999998"
+       transform="translate(-4.8503854,42)">
+      <g
+         id="g1">
+        <g
+           id="g20-2"
+           transform="translate(-2.9295612,16.530796)">
+          <use
+             x="0"
+             y="0"
+             inkscape:tiled-clone-of="#rect4-0"
+             xlink:href="#rect4-0"
+             id="use13-8" />
+          <use
+             x="0"
+             y="0"
+             inkscape:tiled-clone-of="#rect4-0"
+             xlink:href="#rect4-0"
+             transform="translate(2)"
+             id="use14-4" />
+          <use
+             x="0"
+             y="0"
+             inkscape:tiled-clone-of="#rect4-0"
+             xlink:href="#rect4-0"
+             transform="translate(5.9999995)"
+             id="use16-7" />
+          <use
+             x="0"
+             y="0"
+             inkscape:tiled-clone-of="#rect4-0"
+             xlink:href="#rect4-0"
+             transform="translate(9.9999995)"
+             id="use18-2" />
+          <use
+             x="0"
+             y="0"
+             inkscape:tiled-clone-of="#rect4-0"
+             xlink:href="#rect4-0"
+             transform="translate(14)"
+             id="use20-4" />
+          <rect
+             style="fill:none;stroke:#767676;stroke-width:0.0628674;stroke-opacity:1"
+             id="rect4-0"
+             width="2"
+             height="4"
+             x="138.39273"
+             y="49.469204"
+             rx="0"
+             ry="0"
+             inkscape:tile-cx="146.89235"
+             inkscape:tile-cy="60.002581"
+             inkscape:tile-w="2"
+             inkscape:tile-h="3.9999999"
+             inkscape:tile-x0="145.89235"
+             inkscape:tile-y0="58.002581" />
+          <use
+             x="0"
+             y="0"
+             inkscape:tiled-clone-of="#rect4-0"
+             xlink:href="#rect4-0"
+             transform="translate(3.9999995)"
+             id="use15-6" />
+          <use
+             x="0"
+             y="0"
+             inkscape:tiled-clone-of="#rect4-0"
+             xlink:href="#rect4-0"
+             transform="translate(7.9999995)"
+             id="use17-2" />
+          <use
+             x="0"
+             y="0"
+             inkscape:tiled-clone-of="#rect4-0"
+             xlink:href="#rect4-0"
+             transform="translate(12)"
+             id="use19-9" />
+        </g>
+        <rect
+           style="fill:none;stroke:#000000;stroke-width:0.174515;stroke-opacity:1"
+           id="rect3-9"
+           width="16"
+           height="4"
+           x="135.46317"
+           y="66"
+           rx="0"
+           ry="0" />
+      </g>
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
+       x="148.43817"
+       y="115.12021"
+       id="text1"><tspan
+         sodipodi:role="line"
+         id="tspan1"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
+         x="148.43817"
+         y="115.12021">0x 0000</tspan></text>
+    <g
+       id="g20-8"
+       transform="translate(-7.779953,-0.2268104)">
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         id="use13-1" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(2)"
+         id="use14-9" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(5.9999995)"
+         id="use16-9" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(9.9999995)"
+         id="use18-7" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(14)"
+         id="use20-8" />
+      <rect
+         style="fill:none;stroke:#767676;stroke-width:0.0628674;stroke-opacity:1"
+         id="rect4-2"
+         width="2"
+         height="4"
+         x="138.39273"
+         y="49.469204"
+         rx="0"
+         ry="0"
+         inkscape:tile-cx="146.89235"
+         inkscape:tile-cy="60.002581"
+         inkscape:tile-w="2"
+         inkscape:tile-h="3.9999999"
+         inkscape:tile-x0="145.89235"
+         inkscape:tile-y0="58.002581" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(3.9999995)"
+         id="use15-5" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(7.9999995)"
+         id="use17-3" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(12)"
+         id="use19-4" />
+    </g>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.174515;stroke-opacity:1"
+       id="rect3-90"
+       width="16"
+       height="4"
+       x="130.61276"
+       y="49.24239"
+       rx="0"
+       ry="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="148.97011"
+       y="52.362598"
+       id="text1-2"><tspan
+         sodipodi:role="line"
+         id="tspan1-0"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.264583"
+         x="148.97011"
+         y="52.362598">0x 7ffe</tspan></text>
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       id="use2"
+       transform="translate(-4.0763743e-8,-4)" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(-4.2407642e-6,-7.9999996)"
+       id="use3" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(-4.2407642e-6,-40)"
+       id="use4" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(-4.2407642e-6,-36)"
+       id="use5" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(-4.2407642e-6,-32)"
+       id="use6" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(-4.2407642e-6,-28)"
+       id="use7" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(-4.2407642e-6,-24)"
+       id="use8" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(-4.2407642e-6,-20)"
+       id="use9" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(-4.2407642e-6,-16)"
+       id="use10" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(-4.2407642e-6,-12)"
+       id="use11" />
+    <g
+       id="g27"
+       transform="translate(-7.7799535,-4.2268104)">
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         id="use12" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(2)"
+         id="use21" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(5.9999995)"
+         id="use22" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(9.9999995)"
+         id="use23" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(14)"
+         id="use24" />
+      <rect
+         style="fill:none;stroke:#767676;stroke-width:0.0628674;stroke-opacity:1"
+         id="rect24"
+         width="2"
+         height="4"
+         x="138.39273"
+         y="49.469204"
+         rx="0"
+         ry="0"
+         inkscape:tile-cx="146.89235"
+         inkscape:tile-cy="60.002581"
+         inkscape:tile-w="2"
+         inkscape:tile-h="3.9999999"
+         inkscape:tile-x0="145.89235"
+         inkscape:tile-y0="58.002581" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(3.9999995)"
+         id="use25" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(7.9999995)"
+         id="use26" />
+      <use
+         x="0"
+         y="0"
+         inkscape:tiled-clone-of="#rect4-2"
+         xlink:href="#rect4-2"
+         transform="translate(12)"
+         id="use27" />
+    </g>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.174515;stroke-opacity:1"
+       id="rect27"
+       width="16"
+       height="4"
+       x="130.61276"
+       y="45.24239"
+       rx="0"
+       ry="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="148.97011"
+       y="48.362598"
+       id="text27"><tspan
+         sodipodi:role="line"
+         id="tspan27"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.264583"
+         x="148.97011"
+         y="48.362598">0x 7fff  (32kB)</tspan></text>
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.165;stroke-dasharray:0.32649403,0.32649403;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 130.61278,53.242392 c 0,14.757606 0,14.757606 0,14.757606"
+       id="path28" />
+    <path
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.165;stroke-dasharray:0.326494, 0.326494;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 146.61278,53.242394 c 0,14.757606 0,14.757606 0,14.757606"
+       id="path29" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
+       x="148.43817"
+       y="111.05886"
+       id="text29"><tspan
+         sodipodi:role="line"
+         id="tspan29"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
+         x="148.43817"
+         y="111.05886">0x 0001</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
+       x="148.43817"
+       y="106.99751"
+       id="text30"><tspan
+         sodipodi:role="line"
+         id="tspan30"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
+         x="148.43817"
+         y="106.99751">0x 0002</tspan></text>
+  </g>
+</svg>
