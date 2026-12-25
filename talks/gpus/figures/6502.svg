@@ -9,6 +9,9 @@
    id="svg1"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
    sodipodi:docname="6502.svg"
+   inkscape:export-filename="6502.pdf"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -24,12 +27,12 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     showgrid="true"
-     inkscape:zoom="3.7029127"
-     inkscape:cx="483.13318"
-     inkscape:cy="287.20634"
-     inkscape:window-width="1969"
-     inkscape:window-height="1068"
+     showgrid="false"
+     inkscape:zoom="0.82951044"
+     inkscape:cx="352.01486"
+     inkscape:cy="260.99732"
+     inkscape:window-width="1280"
+     inkscape:window-height="802"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -47,10 +50,48 @@
        opacity="0.14901961"
        empspacing="5"
        enabled="true"
-       visible="true" />
+       visible="false" />
   </sodipodi:namedview>
   <defs
      id="defs1">
+    <marker
+       style="overflow:visible"
+       id="marker13"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path13" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
     <linearGradient
        id="swatch2"
        inkscape:swatch="solid">
@@ -67,43 +108,48 @@
      style="display:inline">
     <g
        id="g20"
-       transform="translate(-3.5466133,51.418295)">
+       transform="matrix(1.25,0,0,1,-52.990913,51.530788)">
       <use
          x="0"
          y="0"
          inkscape:tiled-clone-of="#rect4"
          xlink:href="#rect4"
-         id="use13" />
+         id="use13"
+         style="stroke:#cccccc;stroke-opacity:1" />
       <use
          x="0"
          y="0"
          inkscape:tiled-clone-of="#rect4"
          xlink:href="#rect4"
          transform="translate(2)"
-         id="use14" />
+         id="use14"
+         style="stroke:#cccccc;stroke-opacity:1" />
       <use
          x="0"
          y="0"
          inkscape:tiled-clone-of="#rect4"
          xlink:href="#rect4"
          transform="translate(5.9999995)"
-         id="use16" />
+         id="use16"
+         style="stroke:#cccccc;stroke-opacity:1" />
       <use
          x="0"
          y="0"
          inkscape:tiled-clone-of="#rect4"
          xlink:href="#rect4"
          transform="translate(9.9999995)"
-         id="use18" />
+         id="use18"
+         style="stroke:#cccccc;stroke-opacity:1" />
       <use
          x="0"
          y="0"
          inkscape:tiled-clone-of="#rect4"
          xlink:href="#rect4"
          transform="translate(14)"
-         id="use20" />
+         id="use20"
+         style="stroke:#cccccc;stroke-opacity:1" />
       <rect
-         style="fill:none;stroke:#767676;stroke-width:0.0628674;stroke-opacity:1"
+         style="fill:none;stroke:#cccccc;stroke-width:0.0628674;stroke-opacity:1"
          id="rect4"
          width="2"
          height="4"
@@ -123,29 +169,32 @@
          inkscape:tiled-clone-of="#rect4"
          xlink:href="#rect4"
          transform="translate(3.9999995)"
-         id="use15" />
+         id="use15"
+         style="stroke:#cccccc;stroke-opacity:1" />
       <use
          x="0"
          y="0"
          inkscape:tiled-clone-of="#rect4"
          xlink:href="#rect4"
          transform="translate(7.9999995)"
-         id="use17" />
+         id="use17"
+         style="stroke:#cccccc;stroke-opacity:1" />
       <use
          x="0"
          y="0"
          inkscape:tiled-clone-of="#rect4"
          xlink:href="#rect4"
          transform="translate(12)"
-         id="use19" />
+         id="use19"
+         style="stroke:#cccccc;stroke-opacity:1" />
     </g>
     <rect
-       style="fill:none;stroke:#000000;stroke-width:0.174515;stroke-opacity:1"
+       style="fill:none;stroke:#000000;stroke-width:0.195118;stroke-opacity:1"
        id="rect3"
-       width="16"
+       width="20"
        height="4"
-       x="134.84612"
-       y="100.88752"
+       x="120"
+       y="100.99999"
        rx="0"
        ry="0" />
     <g
@@ -156,48 +205,54 @@
        inkscape:tile-h="4"
        inkscape:tile-x0="135.46316"
        inkscape:tile-y0="65.999998"
-       transform="translate(-0.61705211,30.887499)">
+       transform="matrix(-1.2499997,0,0,0.99999999,309.32891,31.000001)">
       <g
-         id="g1">
+         id="g13">
         <g
            id="g20-2"
-           transform="translate(-2.9295612,16.530796)">
+           transform="translate(-2.9295612,16.530796)"
+           style="stroke:#cccccc;stroke-opacity:1">
           <use
              x="0"
              y="0"
              inkscape:tiled-clone-of="#rect4-0"
              xlink:href="#rect4-0"
-             id="use13-8" />
+             id="use13-8"
+             style="stroke:#cccccc;stroke-opacity:1" />
           <use
              x="0"
              y="0"
              inkscape:tiled-clone-of="#rect4-0"
              xlink:href="#rect4-0"
              transform="translate(2)"
-             id="use14-4" />
+             id="use14-4"
+             style="stroke:#cccccc;stroke-opacity:1" />
           <use
              x="0"
              y="0"
              inkscape:tiled-clone-of="#rect4-0"
              xlink:href="#rect4-0"
              transform="translate(5.9999995)"
-             id="use16-7" />
+             id="use16-7"
+             style="stroke:#cccccc;stroke-opacity:1" />
           <use
              x="0"
              y="0"
              inkscape:tiled-clone-of="#rect4-0"
              xlink:href="#rect4-0"
              transform="translate(9.9999995)"
-             id="use18-2" />
+             id="use18-2"
+             style="stroke:#cccccc;stroke-opacity:1" />
           <use
              x="0"
              y="0"
              inkscape:tiled-clone-of="#rect4-0"
              xlink:href="#rect4-0"
              transform="translate(14)"
-             id="use20-4" />
+             id="use20-4"
+             style="stroke:#cccccc;stroke-opacity:1" />
           <rect
-             style="fill:none;stroke:#767676;stroke-width:0.0628674;stroke-opacity:1"
+             style="fill:none;stroke:#cccccc;stroke-width:0.0628674;stroke-opacity:1"
              id="rect4-0"
              width="2"
              height="4"
@@ -217,21 +272,24 @@
              inkscape:tiled-clone-of="#rect4-0"
              xlink:href="#rect4-0"
              transform="translate(3.9999995)"
-             id="use15-6" />
+             id="use15-6"
+             style="stroke:#cccccc;stroke-opacity:1" />
           <use
              x="0"
              y="0"
              inkscape:tiled-clone-of="#rect4-0"
              xlink:href="#rect4-0"
              transform="translate(7.9999995)"
-             id="use17-2" />
+             id="use17-2"
+             style="stroke:#cccccc;stroke-opacity:1" />
           <use
              x="0"
              y="0"
              inkscape:tiled-clone-of="#rect4-0"
              xlink:href="#rect4-0"
              transform="translate(12)"
-             id="use19-9" />
+             id="use19-9"
+             style="stroke:#cccccc;stroke-opacity:1" />
         </g>
         <rect
            style="fill:none;stroke:#000000;stroke-width:0.174515;stroke-opacity:1"
@@ -247,439 +305,177 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
-       x="152.67152"
-       y="104.00771"
+       x="142"
+       y="103.99999"
        id="text1"><tspan
          sodipodi:role="line"
          id="tspan1"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
-         x="152.67152"
-         y="104.00771">0x 0000</tspan></text>
-    <g
-       id="g20-8"
-       transform="translate(-3.5466197,-11.33931)">
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         id="use13-1" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(2)"
-         id="use14-9" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(5.9999995)"
-         id="use16-9" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(9.9999995)"
-         id="use18-7" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(14)"
-         id="use20-8" />
-      <rect
-         style="fill:none;stroke:#767676;stroke-width:0.0628674;stroke-opacity:1"
-         id="rect4-2"
-         width="2"
-         height="4"
-         x="138.39273"
-         y="49.469204"
-         rx="0"
-         ry="0"
-         inkscape:tile-cx="146.89235"
-         inkscape:tile-cy="60.002581"
-         inkscape:tile-w="2"
-         inkscape:tile-h="3.9999999"
-         inkscape:tile-x0="145.89235"
-         inkscape:tile-y0="58.002581" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(3.9999995)"
-         id="use15-5" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(7.9999995)"
-         id="use17-3" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(12)"
-         id="use19-4" />
-    </g>
-    <rect
-       style="fill:none;stroke:#000000;stroke-width:0.174515;stroke-opacity:1"
-       id="rect3-90"
-       width="16"
-       height="4"
-       x="134.84612"
-       y="38.129887"
-       rx="0"
-       ry="0" />
+         x="142"
+         y="103.99999">0x 0000</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.264583"
-       x="153.20346"
-       y="41.250095"
+       x="141.74167"
+       y="41.067375"
        id="text1-2"><tspan
          sodipodi:role="line"
          id="tspan1-0"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.264583"
-         x="153.20346"
-         y="41.250095">0x 7ffe</tspan></text>
+         x="141.74167"
+         y="41.067375">0x 7ffe</tspan></text>
     <use
        x="0"
        y="0"
        inkscape:tiled-clone-of="#g2"
        xlink:href="#g2"
        id="use2"
-       transform="translate(-6.6666667e-8,-4)" />
+       transform="translate(-5.2871082e-6,-4)" />
     <use
        x="0"
        y="0"
        inkscape:tiled-clone-of="#g2"
        xlink:href="#g2"
-       transform="translate(-4.2666667e-6,-7.9999996)"
+       transform="translate(9.2132748e-6,-8.0000039)"
        id="use3" />
     <use
        x="0"
        y="0"
        inkscape:tiled-clone-of="#g2"
        xlink:href="#g2"
-       transform="translate(-4.2666667e-6,-40)"
+       transform="translate(9.2132761e-6,-40.000003)"
        id="use4" />
     <use
        x="0"
        y="0"
        inkscape:tiled-clone-of="#g2"
        xlink:href="#g2"
-       transform="translate(-4.2666667e-6,-36)"
+       transform="translate(3.9261695e-6,-36.000003)"
        id="use5" />
     <use
        x="0"
        y="0"
        inkscape:tiled-clone-of="#g2"
        xlink:href="#g2"
-       transform="translate(-4.2666667e-6,-32)"
+       transform="translate(3.9261696e-6,-32.000003)"
        id="use6" />
     <use
        x="0"
        y="0"
        inkscape:tiled-clone-of="#g2"
        xlink:href="#g2"
-       transform="translate(-4.2666667e-6,-28)"
+       transform="translate(3.9261694e-6,-28.000003)"
        id="use7" />
     <use
        x="0"
        y="0"
        inkscape:tiled-clone-of="#g2"
        xlink:href="#g2"
-       transform="translate(-4.2666667e-6,-24)"
+       transform="translate(3.9261691e-6,-24.000003)"
        id="use8" />
     <use
        x="0"
        y="0"
        inkscape:tiled-clone-of="#g2"
        xlink:href="#g2"
-       transform="translate(-4.2666667e-6,-20)"
+       transform="translate(3.926165e-6,-20.000004)"
        id="use9" />
     <use
        x="0"
        y="0"
        inkscape:tiled-clone-of="#g2"
        xlink:href="#g2"
-       transform="translate(-4.2666667e-6,-16)"
+       transform="translate(3.9261694e-6,-16.000004)"
        id="use10" />
     <use
        x="0"
        y="0"
        inkscape:tiled-clone-of="#g2"
        xlink:href="#g2"
-       transform="translate(-4.2666667e-6,-12)"
+       transform="translate(9.2132734e-6,-12.000004)"
        id="use11" />
-    <g
-       id="g27"
-       transform="translate(-3.5466202,-15.33931)">
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         id="use12" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(2)"
-         id="use21" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(5.9999995)"
-         id="use22" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(9.9999995)"
-         id="use23" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(14)"
-         id="use24" />
-      <rect
-         style="fill:none;stroke:#767676;stroke-width:0.0628674;stroke-opacity:1"
-         id="rect24"
-         width="2"
-         height="4"
-         x="138.39273"
-         y="49.469204"
-         rx="0"
-         ry="0"
-         inkscape:tile-cx="146.89235"
-         inkscape:tile-cy="60.002581"
-         inkscape:tile-w="2"
-         inkscape:tile-h="3.9999999"
-         inkscape:tile-x0="145.89235"
-         inkscape:tile-y0="58.002581" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(3.9999995)"
-         id="use25" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(7.9999995)"
-         id="use26" />
-      <use
-         x="0"
-         y="0"
-         inkscape:tiled-clone-of="#rect4-2"
-         xlink:href="#rect4-2"
-         transform="translate(12)"
-         id="use27" />
-    </g>
-    <rect
-       style="fill:none;stroke:#000000;stroke-width:0.174515;stroke-opacity:1"
-       id="rect27"
-       width="16"
-       height="4"
-       x="134.84612"
-       y="34.129887"
-       rx="0"
-       ry="0" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.264583"
-       x="153.20346"
-       y="37.250095"
+       x="141.78436"
+       y="36.902283"
        id="text27"><tspan
          sodipodi:role="line"
          id="tspan27"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.264583"
-         x="153.20346"
-         y="37.250095">0x 7fff  (32kB)</tspan></text>
+         x="141.78436"
+         y="36.902283">0x 7fff  (32kB)</tspan></text>
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.165;stroke-dasharray:0.326494, 0.326494;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 134.84611,42.129891 c 0,14.757606 0,14.757606 0,14.757606"
+       d="m 120,42.242391 c 0,14.757606 0,14.757606 0,14.757606"
        id="path28" />
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.165;stroke-dasharray:0.326494, 0.326494;stroke-dashoffset:0;stroke-opacity:1"
-       d="m 150.84611,42.129893 c 0,14.757606 0,14.757606 0,14.757606"
+       d="m 140,42.242391 c 0,14.757606 0,14.757606 0,14.757606"
        id="path29" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
-       x="152.67152"
-       y="99.946365"
+       x="141.78436"
+       y="100.02476"
        id="text29"><tspan
          sodipodi:role="line"
          id="tspan29"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
-         x="152.67152"
-         y="99.946365">0x 0001</tspan></text>
+         x="141.78436"
+         y="100.02476">0x 0001</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
-       x="152.67152"
-       y="95.885033"
+       x="141.78436"
+       y="95.966713"
        id="text30"><tspan
          sodipodi:role="line"
          id="tspan30"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none"
-         x="152.67152"
-         y="95.885033">0x 0002</tspan></text>
+         x="141.78436"
+         y="95.966713">0x 0002</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none;stroke-opacity:1"
-       x="131.11768"
-       y="114.88049"
+       x="117.20158"
+       y="124.53389"
        id="text2"><tspan
          sodipodi:role="line"
          id="tspan2"
-         x="131.11768"
-         y="114.88049">Memory</tspan></text>
+         x="117.20158"
+         y="124.53389">Memory</tspan></text>
     <rect
        style="fill:#e9ddaf;fill-opacity:1;stroke:#000000;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
        id="rect2"
        width="32"
        height="48"
-       x="63.000004"
+       x="50"
        y="56.999996" />
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:6.35px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000080;fill-opacity:1;stroke:none;stroke-width:0.265;stroke-dasharray:none;stroke-opacity:1"
-       x="64.75061"
-       y="115.09485"
+       x="51.061638"
+       y="124.33914"
        id="text5"><tspan
          sodipodi:role="line"
          id="tspan5"
-         x="64.75061"
-         y="115.09485">Processor</tspan></text>
+         x="51.061638"
+         y="124.33914">Processor</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82222px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
-       x="63.762211"
-       y="61.399731"
+       x="50.955429"
+       y="61.558327"
        id="text6"><tspan
          sodipodi:role="line"
          id="tspan6"
-         x="63.762211"
-         y="61.399731">Clock</tspan></text>
+         x="50.955429"
+         y="61.558327">Clock</tspan></text>
     <path
        style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
-       d="M 49.000001,61.999997 H 52 v -2.999999 h 3 v 2.999999 h 3.000001 v -2.999999 h 3"
+       d="M 35.000001,61.999993 H 38 v -2.999999 h 3 v 2.999999 h 3.000001 v -2.999999 h 3"
        id="path6" />
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
-       x="138.52733"
-       y="68.147064"
-       id="text7"
-       transform="scale(1.005327,0.99470127)"><tspan
-         sodipodi:role="line"
-         id="tspan7"
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="138.52733"
-         y="68.147064">1</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
-       x="134.30962"
-       y="68.192871"
-       id="text8"
-       transform="scale(1.005327,0.99470123)"><tspan
-         sodipodi:role="line"
-         id="tspan8"
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="134.30962"
-         y="68.192871">0</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
-       x="136.43289"
-       y="68.192871"
-       id="text9"
-       transform="scale(1.005327,0.99470123)"><tspan
-         sodipodi:role="line"
-         id="tspan9"
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="136.43289"
-         y="68.192871">0</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
-       x="140.47961"
-       y="68.192871"
-       id="text10"
-       transform="scale(1.005327,0.99470127)"><tspan
-         sodipodi:role="line"
-         id="tspan10"
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="140.47961"
-         y="68.192871">1</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
-       x="142.4319"
-       y="68.192871"
-       id="text11"
-       transform="scale(1.005327,0.99470127)"><tspan
-         sodipodi:role="line"
-         id="tspan11"
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="142.4319"
-         y="68.192871">1</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
-       x="144.38419"
-       y="68.192871"
-       id="text12"
-       transform="scale(1.005327,0.99470124)"><tspan
-         sodipodi:role="line"
-         id="tspan12"
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="144.38419"
-         y="68.192871">0</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
-       x="146.33647"
-       y="68.192871"
-       id="text13"
-       transform="scale(1.005327,0.99470127)"><tspan
-         sodipodi:role="line"
-         id="tspan13"
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="146.33647"
-         y="68.192871">1</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
-       x="148.28876"
-       y="68.192871"
-       id="text14"
-       transform="scale(1.005327,0.99470127)"><tspan
-         sodipodi:role="line"
-         id="tspan14"
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="148.28876"
-         y="68.192871">1</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.82223px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264999;stroke-dasharray:none;stroke-opacity:1"
@@ -694,31 +490,145 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
-       x="152.76643"
-       y="68.192871"
+       x="141.64568"
+       y="67.944206"
        id="text16"
-       transform="scale(1.005327,0.99470125)"><tspan
+       transform="scale(1.005327,0.99470124)"><tspan
          sodipodi:role="line"
          id="tspan16"
          style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="152.76643"
-         y="68.192871">= 00111011<tspan
+         x="141.64568"
+         y="67.944206">= 00111011<tspan
    style="font-size:65%;baseline-shift:sub"
    id="tspan19">2</tspan></tspan><tspan
          sodipodi:role="line"
          style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="152.76643"
-         y="71.739449"
+         x="141.64568"
+         y="71.871841"
          id="tspan17">= 3b<tspan
    style="font-size:65%;baseline-shift:sub"
    id="tspan20">16</tspan></tspan><tspan
          sodipodi:role="line"
          style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.266412"
-         x="152.76643"
-         y="75.286018"
+         x="141.64568"
+         y="75.799484"
          id="tspan18">= 59<tspan
    style="font-size:65%;baseline-shift:sub"
    id="tspan21">10</tspan> </tspan></text>
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(3.9261677e-6,-59.000002)"
+       id="use1" />
+    <use
+       x="0"
+       y="0"
+       inkscape:tiled-clone-of="#g2"
+       xlink:href="#g2"
+       transform="translate(1.0528322e-5,-63.000002)"
+       id="use12" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
+       x="124.59578"
+       y="68.147064"
+       id="text7"
+       transform="scale(1.005327,0.99470123)"><tspan
+         sodipodi:role="line"
+         id="tspan7"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266412"
+         x="124.59578"
+         y="68.147064">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
+       x="119.85177"
+       y="68.192871"
+       id="text8"
+       transform="scale(1.005327,0.99470123)"><tspan
+         sodipodi:role="line"
+         id="tspan8"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266412"
+         x="119.85177"
+         y="68.192871">0</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
+       x="122.50137"
+       y="68.192871"
+       id="text9"
+       transform="scale(1.005327,0.99470123)"><tspan
+         sodipodi:role="line"
+         id="tspan9"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266412"
+         x="122.50137"
+         y="68.192871">0</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
+       x="127.0744"
+       y="68.192871"
+       id="text10"
+       transform="scale(1.005327,0.99470123)"><tspan
+         sodipodi:role="line"
+         id="tspan10"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266412"
+         x="127.0744"
+         y="68.192871">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
+       x="129.55309"
+       y="68.192871"
+       id="text11"
+       transform="scale(1.005327,0.99470123)"><tspan
+         sodipodi:role="line"
+         id="tspan11"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266412"
+         x="129.55309"
+         y="68.192871">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
+       x="132.03175"
+       y="68.192871"
+       id="text12"
+       transform="scale(1.005327,0.99470123)"><tspan
+         sodipodi:role="line"
+         id="tspan12"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266412"
+         x="132.03175"
+         y="68.192871">0</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
+       x="134.51042"
+       y="68.192871"
+       id="text13"
+       transform="scale(1.005327,0.99470123)"><tspan
+         sodipodi:role="line"
+         id="tspan13"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266412"
+         x="134.51042"
+         y="68.192871">1</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:2.83726px;font-family:'Fira Sans';-inkscape-font-specification:'Fira Sans, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;writing-mode:lr-tb;direction:ltr;fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266411;stroke-dasharray:none;stroke-opacity:1"
+       x="137.03023"
+       y="68.192871"
+       id="text14"
+       transform="scale(1.005327,0.99470123)"><tspan
+         sodipodi:role="line"
+         id="tspan14"
+         style="fill:#808080;fill-opacity:1;stroke:none;stroke-width:0.266412"
+         x="137.03023"
+         y="68.192871">1</tspan></text>
+    <path
+       style="opacity:1;fill:none;stroke-width:0.265;stroke:#000000;stroke-opacity:1;stroke-dasharray:none;marker-start:url(#Triangle);marker-end:url(#marker13)"
+       d="m 85.000001,99.999995 31.872689,0.05805"
+       id="path12" />
   </g>
   <g
      inkscape:groupmode="layer"

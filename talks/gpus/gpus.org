@@ -26,7 +26,10 @@ Used in the micro:bit version 2.
 - Maybe a few x 100,000 transistors
 - 16 registers (including SP and link register) plus two status registers
 - 3 stage pipeline (fetch, decode, execute)
-  
+
+
+
+
 ** Zen 5 core
 
 - 1MB per core L2 cache
